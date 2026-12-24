@@ -1,0 +1,23 @@
+/* ============================================================
+   Info JTMK - EXTERNAL CSS, linked by every page (after Bootstrap).
+   Most styles come from Bootstrap 5. This file only adds a few
+   basic rules of our own.
+   - INTERNAL CSS: the <style> block in akademik.html
+   - INLINE CSS: the style="" attribute on the map in tentang.html
+   ============================================================ */
+
+/* CSS variables: change the department colours here only */
+:root {
+    --jtmk-biru: #0b3d91;
+    --jtmk-biru-2: #1565c0;
+    --jtmk-hijau: #00897b;
+}
+/* 1. Element selector */
+html {
+    scroll-behavior: smooth;
+}
+
+/* 2. Group selector */
+h1, h2 {
+    letter-spacing: -0.5px;
+}
